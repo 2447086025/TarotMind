@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="af5ca940-6799-4383-b8be-9477dc86ea54" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="userSettingsFile" value="C:\Users\24470\.m2\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000000002" />
+      <entry key="MS500" value="1.0011362526629974" />
+      <entry key="S2" value="1.3085939078405187" />
+      <entry key="S5" value="1.9470057169767123" />
+      <entry key="S10" value="2.3762201384075947" />
+      <entry key="S30" value="2.7656930736882632" />
+      <entry key="S60" value="2.879197865084293" />
+      <entry key="M2" value="2.9386581242576657" />
+      <entry key="M5" value="2.975233703061702" />
+      <entry key="M10" value="2.988152392426243" />
+      <entry key="M15" value="3.0168520230906966" />
+      <entry key="M30" value="4.250901212418428" />
+      <entry key="H1" value="12.265258298786714" />
+      <entry key="H2" value="28.778078142308235" />
+      <entry key="H4" value="46.598589934434216" />
+      <entry key="D1" value="71.41066976140814" />
+      <entry key="W1" value="77.01792080049582" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="5.513693696478962E-252" />
+      <entry key="S30" value="3.9137633137469555E-84" />
+      <entry key="S60" value="3.861731081155971E-42" />
+      <entry key="M2" value="3.903734913558702E-21" />
+      <entry key="M5" value="1.5768226194147726E-8" />
+      <entry key="M10" value="2.5589932096546457E-4" />
+      <entry key="M15" value="0.006607437488252201" />
+      <entry key="M30" value="0.1763888778615069" />
+      <entry key="H1" value="0.9542728264212089" />
+      <entry key="H2" value="2.3760738334646803" />
+      <entry key="H4" value="3.950152416537648" />
+      <entry key="D1" value="6.328012256609792" />
+      <entry key="W1" value="6.898759162921551" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9330329915368074" />
+      <entry key="MS500" value="0.9871423288897078" />
+      <entry key="S2" value="1.287983862970617" />
+      <entry key="S5" value="1.9240898519965137" />
+      <entry key="S10" value="2.3597642784144406" />
+      <entry key="S30" value="2.758686641132524" />
+      <entry key="S60" value="2.8754723093983094" />
+      <entry key="M2" value="2.936737053999253" />
+      <entry key="M5" value="2.9744509404827206" />
+      <entry key="M10" value="2.9880138841727217" />
+      <entry key="M15" value="3.023184598339298" />
+      <entry key="M30" value="4.4269577847937045" />
+      <entry key="H1" value="13.21882921467939" />
+      <entry key="H2" value="31.153269894841728" />
+      <entry key="H4" value="50.54800607958115" />
+      <entry key="D1" value="77.73848685781157" />
+      <entry key="W1" value="83.91664964971297" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3EFTFRS9D0ezjjzEHdRg25RN1KL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven.TarotMind-admin [org.apache.maven.plugins:maven-install-plugin:3.1.1:install].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Notification.DisplayName-DoNotAsk-DatabaseConfigFileWatcher.found": "发现新的/更新的数据库配置",
+    "Notification.DoNotAsk-DatabaseConfigFileWatcher.found": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.TarotMindApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/Code/Java/TarotMind",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "E:/Code/Java/TarotMind/src/main/java/com/gyp/Main.java",
+    "project.structure.last.edited": "项目",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "com.itangcent.idea.plugin.configurable.AccountConfigurable.apifox",
+    "vue.rearranger.settings.migration": "true",
+    "应用程序.Main.executor": "Run"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\Code\Java\TarotMind\src\main\resources" />
+      <recent name="E:\Code\Java\TarotMind" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="TarotMind" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="TarotMind" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <configuration name="TarotMindApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <additionalParameters>
+        <param>
+          <option name="enabled" value="true" />
+          <option name="name" value="management.endpoint.env.show-values" />
+          <option name="value" value="when_authorized" />
+        </param>
+      </additionalParameters>
+      <module name="TarotMind-admin" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.gyp.tarotmind.TarotMindApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.gyp.tarotmind.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.TarotMindApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="af5ca940-6799-4383-b8be-9477dc86ea54" name="更改" comment="" />
+      <created>1779773216139</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779773216139</updated>
+      <workItem from="1779773217338" duration="1048000" />
+      <workItem from="1779775289336" duration="1600000" />
+      <workItem from="1779777352756" duration="52000" />
+      <workItem from="1779779607867" duration="1336000" />
+      <workItem from="1779780988928" duration="14645000" />
+      <workItem from="1779800588517" duration="799000" />
+      <workItem from="1779948627655" duration="10409000" />
+      <workItem from="1780019926835" duration="5190000" />
+      <workItem from="1780553531555" duration="4158000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="dependencySupport" implementationName="java:org.springframework:spring-core" />
+    <option featureType="dependencySupport" implementationName="executable:docker" />
+    <option featureType="dependencySupport" implementationName="java:jakarta.validation:jakarta.validation-api" />
+    <option featureType="dependencySupport" implementationName="java:io.projectreactor:reactor-core" />
+    <option featureType="dependencySupport" implementationName="executable:kubectl" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework.data:spring-data-commons" />
+    <option featureType="dependencySupport" implementationName="java:org.hibernate.validator:hibernate-validator" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework.boot:spring-boot" />
+    <option featureType="dependencySupport" implementationName="java:org.springframework:spring-webmvc" />
+    <option featureType="dependencySupport" implementationName="java:org.projectlombok:lombok" />
+  </component>
+</project>
